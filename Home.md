@@ -9,20 +9,28 @@ Make sure your code is readable and maintainable and preferably object oriented.
 
 
 Sample input and output:
+
+
 No. of players for each team: 5 No. of overs: 2
+
+
 Batting Order for team 1:
-P1
-P2
-P3
-P4
-P5 
+* P1
+* P2
+* P3
+* P4
+* P5 
 
 Over 1: 1
 1 1 1 1 2
 
 
 Scorecard for Team 1:
+
+
 Player Name
+
+
 P1* 3003 P2* 4003 P3 0000
 Score
 4s 6s
